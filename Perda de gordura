@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>[Nome do App] - Transforme seu Corpo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #0a74da;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+        }
+
+        .cta-button {
+            background-color: #ff9f00;
+            color: white;
+            padding: 10px 20px;
+            font-size: 1.2em;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .cta-button:hover {
+            background-color: #e68900;
+        }
+
+        .section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .video-container {
+            margin: 20px 0;
+        }
+
+        .video-container iframe {
+            width: 80%;
+            height: 400px;
+            border: none;
+        }
+
+        .benefits, .testimonials, .faq {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 40px;
+        }
+
+        .benefits div, .testimonials div, .faq div {
+            width: 30%;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin: 10px;
+            border-radius: 8px;
+        }
+
+        .benefits h3, .testimonials h3, .faq h3 {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+
+        .cta-final {
+            background-color: #0a74da;
+            color: white;
+            padding: 20px;
+            font-size: 1.5em;
+            text-align: center;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>[Nome do App] - Transforme Seu Corpo</h1>
+        <a href="#download" class="cta-button">Baixe Agora</a>
+    </header>
+
+    <!-- Introdução -->
+    <section class="section">
+        <h2>Transforme Seu Corpo e Sua Vida com [Nome do App]</h2>
+        <p>Está cansado de lutar contra a balança? Com o [Nome do App], você pode perder gordura de forma eficaz, saudável e sem sacrifícios extremos. Descubra como nosso aplicativo pode transformar seu corpo e sua saúde!</p>
+    </section>
+
+    <!-- VSL (Vídeo de Vendas) -->
+    <section class="section video-container">
+        <h2>Assista ao Vídeo e Descubra Como Funciona</h2>
+        <iframe src="https://www.youtube.com/embed/seu-video-id" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </section>
+
+    <!-- Como Funciona -->
+    <section class="section">
+        <h2>Como Funciona o [Nome do App]</h2>
+        <div>
+            <p><strong>Plano Personalizado de Alimentação:</strong> Criado especialmente para o seu corpo e objetivos.</p>
+            <p><strong>Treinos Sob Medida:</strong> Acompanhe treinos simples e eficazes, adequados ao seu nível.</p>
+            <p><strong>Acompanhamento Diário:</strong> Fique motivado e no caminho certo com notificações diárias.</p>
+        </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section class="section benefits">
+        <div>
+            <h3>Resultados Rápidos</h3>
+            <p>Perda de gordura rápida e sustentável, sem dietas extremas.</p>
+        </div>
+        <div>
+            <h3>Sem Equipamentos Caros</h3>
+            <p>Treine onde e quando quiser, sem precisar de equipamentos sofisticados.</p>
+        </div>
+        <div>
+            <h3>Apoio Contínuo</h3>
+            <p>Apoio diário para garantir que você não desista no meio do caminho.</p>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="section testimonials">
+        <div>
+            <h3>Maria S.</h3>
+            <p>"Perdi 7 kg em 1 mês! O [Nome do App] realmente fez a diferença na minha vida!"</p>
+        </div>
+        <div>
+            <h3>Carlos M.</h3>
+            <p>"Nada funcionou tão bem quanto o [Nome do App]. Simples, direto e muito eficiente!"</p>
+        </div>
+        <div>
+            <h3>Julia R.</h3>
+            <p>"O melhor aplicativo que já usei para perder gordura de forma saudável. Recomendo muito!"</p>
+        </div>
+    </section>
+
+    <!-- Oferta Especial -->
+    <section class="section">
+        <h2>Oferta Especial!</h2>
+        <p><strong>Teste Gratuito por 7 Dias!</strong> Experimente nosso aplicativo e veja como ele pode ajudar você a atingir seus objetivos. Após o período de teste, o preço é apenas <strong>R$ XX,XX/mês</strong> com um desconto especial para os primeiros 100 usuários!</p>
+        <a href="#download" class="cta-button">Baixe Agora e Transforme Sua Vida</a>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq">
+        <div>
+            <h3>Preciso de Equipamento Especial?</h3>
+            <p>Não, você pode treinar em qualquer lugar, com ou sem equipamentos.</p>
+        </div>
+        <div>
+            <h3>Posso Usar em Qualquer Idade?</h3>
+            <p>Sim! O app é adequado para todas as idades e necessidades nutricionais.</p>
+        </div>
+        <div>
+            <h3>E Se Eu Não Gostar?</h3>
+            <p>Garantimos seu dinheiro de volta em 30 dias, sem perguntas!</p>
+        </div>
+    </section>
+
+    <!-- Chamada Final -->
+    <section class="cta-final">
+        <p><strong>Está Pronto para Transformar Seu Corpo?</strong></p>
+        <a href="#download" class="cta-button">Baixar Agora</a>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>© 2025 [Nome do App]. Todos os direitos reservados.</p>
+        <p><a href="#">Termos de Uso</a> | <a href="#">Política de Privacidade</a></p>
+    </footer>
+
+</body>
+</html>
